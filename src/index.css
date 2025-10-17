@@ -1,0 +1,9 @@
+/* Tambahkan tiga direktif ini di bagian atas file CSS utama Anda */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opsional: Terapkan font Inter secara global */
+body {
+    font-family: 'Inter', sans-serif;
+}
